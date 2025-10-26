@@ -1,35 +1,25 @@
-# Relatório de Manutenção Refratário (PWA)
+# Relatório de Manutenção Refratário (PWA) - v2
 
-App PWA para gerar relatórios de manutenção (caldeiraria / refratário) com upload de fotos antes/depois e exportação para PDF.
+Arquivos prontos para rodar com Vite + React e publicar como PWA.
 
-## Como usar (local)
-
-1. Instale dependências:
+## Testar localmente
 ```bash
 npm install
-```
-
-2. Rode em desenvolvimento:
-```bash
 npm run dev
+# abra http://localhost:5173 no navegador
 ```
 
-3. Abra o endereço mostrado (ex: http://localhost:5173) no seu celular ou computador.
+## Build
+```bash
+npm run build
+# os arquivos finais estarão em dist/
+```
 
-4. Para instalar no Android: abra no Chrome e escolha **Adicionar à tela inicial**.
+## Deploy rápido (Vercel)
+1. Crie um repositório no GitHub e envie os arquivos deste projeto.
+2. No Vercel crie novo projeto apontando para o repositório.
+3. Deploy automático — abra a URL gerada e instale no celular via "Adicionar à tela inicial".
 
-## Build e deploy
-
-### Vercel (recomendado)
-1. Crie um repositório no GitHub com este código.
-2. Conecte o repositório no Vercel (https://vercel.com) e faça deploy.
-3. Abra a URL pública no celular e use **Adicionar à tela inicial**.
-
-### GitHub Pages
-1. Faça o build: `npm run build`
-2. Envie os arquivos da pasta `dist` para um repositório GitHub e habilite Pages — ou use um workflow de GitHub Actions para publicar `dist` automaticamente.
-
-## Observações
-- O app salva um rascunho localmente no `localStorage`.
-- PDF é gerado localmente com `html2canvas` + `jsPDF`.
-- Por segurança, não compartilhe este app publicamente se preferir uso pessoal.
+## Nota
+- Se os uploads de imagem não aparecerem no PDF, verifique se as imagens foram carregadas corretamente no preview antes de exportar.
+- Para testes em local e celular use a mesma rede ou faça deploy (Vercel é mais simples).
